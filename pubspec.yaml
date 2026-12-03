@@ -54,4 +54,3 @@ flutter:
     - assets/images/
     - assets/avatars/
     - assets/audio/
-    - .env
